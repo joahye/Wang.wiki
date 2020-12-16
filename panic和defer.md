@@ -22,12 +22,12 @@ func f(){
 }
 ```
 
-**输出结果：**
-**a**
-**c**
-**55**
-**d**
+> 输出结果：
+> a
+> c
+> 55
+> d
 
 
-> 备注：
-> [原文地址](https://www.cnblogs.com/ghj1976/archive/2013/02/11/2910114.html)
+**备注：**
+**[原文地址](https://www.cnblogs.com/ghj1976/archive/2013/02/11/2910114.html)**
