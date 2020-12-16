@@ -1,3 +1,12 @@
+# git工作区
+![git示意图](https://mmbiz.qpic.cn/mmbiz_png/e1jmIzRpwWiaEynpFwWSmr59icj386rKKxiaCC3m4XHaxHaaqLkYlukTUALnHN74icx3VZyIM3uEXz7JA9ldicwe8BQ/640?tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+
+* Workspace：工作区
+* Index / Stage：暂存区
+* Repository：仓库区（或本地仓库）
+* Remote：远程仓库
+
+
 # 分支相关
 
 ## 创建本地分支
